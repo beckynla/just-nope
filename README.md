@@ -194,4 +194,4 @@ resetButton.addEventListener('click', initializeUI); // Clicking reset button re
 
 // 6. Initialize the UI when the DOM is fully loaded
 document.addEventListener('DOMContentLoaded', initializeUI);
-```
+```# just-nope
