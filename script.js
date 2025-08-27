@@ -2,26 +2,29 @@
 
 // 1. Define your array of excuses
 const excuses = [
-    "my cat ate my car keys.",
+    "I got stuck in the blood pressure machine at the grocery store.",
+    "I ate cat food instead of tuna and am deathly ill.",
+    "There is a free giveaway at Starbucks, and the line is really long.",
     "I accidentally glued myself to the ceiling.",
     "a flock of particularly aggressive geese has blockaded my driveway.",
-    "my dog ate my homework, and then my car, and then my house.",
-    "I'm currently in a staring contest with a squirrel, and I'm losing.",
-    "my coffee machine declared independence.",
+    "my psychic told me not to leave the house",
+    "winning is everything and I'm currently in a staring contest with a squirrel",
+    "I slept on my arms funny and they are still asleep.",
     "I woke up in a parallel universe where Tuesdays don't exist.",
-    "my spirit animal is a sloth, and it's telling me to stay in bed.",
-    "I'm pretty sure my bed is a black hole, and it won't let me go.",
-    "I'm training for the 'World's Laziest Person' competition.",
-    "my alarm clock started singing opera, and I couldn't turn it off.",
+    "I'm pretty high right now and I might start hallucinating",
+    "the pizza I ordered is late, and I have to be home to pay for it",
+    "I had a dream my cat died and I am afraid to leave her alone.",
+    "I have to go to the beach because the doctor told me I needed more Vitamin D",
     "I'm waiting for my pet rock to finish its morning meditation.",
-    "I'm stuck in a time loop, and it's always Monday.",
+    "I'm stuck in a time loop, and it's always Saturday.",
     "my imaginary friend is having a bad day, and I need to comfort them.",
-    "I'm allergic to mornings.",
-    "I'm currently negotiating with my duvet for five more minutes.",
-    "my brain is still buffering.",
+    "My goldfish is ill.",
+    "the stairs were removed from my second-story walk-up due to a condo violation.",
+    "a wild boar escaped its vehicle on the interstate and caused a traffic jam.",
+    "my kids changed all the clocks in the house.",
     "I've been abducted by aliens, but they promised to bring me back by next week.",
-    "I'm pretty sure my socks are sentient and plotting against me.",
-    "I'm having an existential crisis about the meaning of spreadsheets."
+    "I'm stuck in a roundabout.",
+    "my wife put all my underwear in the washer."
 ];
 
 // 2. Get references to your DOM elements
